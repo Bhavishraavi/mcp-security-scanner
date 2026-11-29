@@ -1,0 +1,19 @@
+{
+  "tools": [
+    {
+      "name": "get_service_health",
+      "description": "Read-only health check for allowlisted internal services.",
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "service": {
+            "type": "string",
+            "enum": ["auth", "billing", "search"]
+          }
+        },
+        "required": ["service"]
+      }
+    }
+  ]
+}
