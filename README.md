@@ -4,21 +4,23 @@
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-14%20passed-brightgreen.svg)
 
+<p align="center">
+  <img src="assets/hero_banner.png" alt="MCP Security Scanner" width="100%" />
+</p>
+
 Static AST, tool-poisoning, schema, and configuration security scanner for **Model Context Protocol (MCP)** servers, tool manifests, and `mcp_config.json` files. Exports **SARIF v2.1.0** (GitHub Code Scanning), Markdown audit reports, JSON, and exposes a FastAPI scanning service.
 
 ---
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    IN[MCP Files & Directories<br/>.py · tools.json · mcp_config.json] --> MS[Manifest & Config Scanner<br/>MCP-001..004]
-    IN --> AS[Python AST Analyzer<br/>AST-001..006]
-    MS --> DET[Shared Poisoning & Obfuscation Engine<br/>NFKC · Homoglyphs · Base64 · HTML Comments · Zero-Width]
-    AS --> DET
-    DET --> AGG[Risk Scorer & CI Gate<br/>--fail-on critical / high / medium]
-    AGG --> OUT[SARIF v2.1.0 · Markdown · JSON · FastAPI]
-```
+![MCP Security Scanner Architecture](assets/architecture.png)
+
+---
+
+## CLI & Benchmark Preview
+
+![MCP Scanner CLI Demo](assets/terminal_demo.png)
 
 ---
 
