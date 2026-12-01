@@ -5,7 +5,7 @@
 ![Tests](https://img.shields.io/badge/tests-14%20passed-brightgreen.svg)
 
 <p align="center">
-  <img src="assets/hero_banner.png" alt="MCP Security Scanner" width="100%" />
+  <img src="assets/banner.png" alt="MCP Security Scanner" width="100%" />
 </p>
 
 Static AST, tool-poisoning, schema, and configuration security scanner for **Model Context Protocol (MCP)** servers, tool manifests, and `mcp_config.json` files. Exports **SARIF v2.1.0** (GitHub Code Scanning), Markdown audit reports, JSON, and exposes a FastAPI scanning service.
